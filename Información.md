@@ -11,7 +11,7 @@ Semáforo Intelixente Conectado
 - Clara Suárez Alende
 
 #### Breve descripción da idea do proxecto.
-Creación dun semáforo intelixente capaz de detectar a presencia de vehículos e peatóns, permitindo adaptar o seu comportamento a estas condicións. Tamén contaría coa capacidade de modificar o seu comportamento dependendo da hora do día e reportar o seu estado a servizos externos. Permite ademáis mostrar información aos peatóns mediante unha matriz led.
+Creación dun semáforo intelixente capaz de detectar a presencia de vehículos e peatóns, permitindo adaptar o seu comportamento a estas condicións. Tamén contaría coa capacidade de modificar o seu comportamento dependendo da hora do día e reportar o seu estado a servizos externos. Permite ademáis mostrar información aos peatóns mediante unha matriz led. Os datos proporcionados polo semáforo poderían ser tamén utilizados para obter métricas e realizar a sua posterior visualización ou análise.
 
 #### Sensores/actuadores requiridos.
 - Módulo de semáforo
