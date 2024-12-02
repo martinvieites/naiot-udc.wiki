@@ -21,3 +21,4 @@ Creación dun semáforo intelixente capaz de detectar a presencia de vehículos 
 - Módulo de pulsador dixital
 - LED RGB
 - Zumbador
+- Sensor de luz
