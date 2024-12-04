@@ -1,1 +1,39 @@
-prueba
+#### Deseño
+
+#### Implementación
+
+###### Cloud (FlowFuse)
+
+Cando calquera dos sensores presentes no semáforo sufre un cambio no seu estado, a súa correspondente mensaxe desencadea unha acción dentro de FlowFuse. Todos eles publican dentro do tópico correspondente os cambios que se realizan en cada un dos semáforos (vehículos ou peatóns).
+
+- Sensor Luminosidade
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/9ce90f76-9ef8-4e61-ac63-0a839b629f6b">
+
+Neste caso cando se recibe a actualización do valor deste sensor, compárase cun valor establecido que nos indicaría se é de noite ou de día. Posteriormente modifícanse as variables que almacenan o estado dos semáforos e envíanselle as actualizacións a este mediante MQTT. Finalmente o semáforo recibe as actualizacións dende o MQTT e actualiza o seu estado, funcionando de xeito convencional cando é de día e poñéndose en ámbar durante a noite. 
+
+- Botón
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/befa6266-1fef-4f85-b4ec-2bee7f116e7f">
+
+Cando se recibe unha pulsación do botón comprobase que o semáforo dos vehículos se encontra en verde e iníciase a secuencia normal dun semáforo para pasar de verde a vermello. A diferencia dun semáforo real este non permitiría de novo o paso dos vehículos de xeito automático despois dun tempo, se non que dependeríamos do seguinte sensor para realizar esta acción.
+
+- Sensor de distancia
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/f660e108-c904-413d-bfcf-9d48de8199d5">
+
+Cando o semáforo dos vehículos se atopa cerrado e se detecta a presenza dalgún vehículo esperando, indicaselle ao semáforo que debe iniciar a secuencia para permitir o paso destes. Primeiro envíase a orde de comenzar o temporizador que se mostrará aos peatóns e posteriormente envíase a mensaxe que establece o semáforo para permitir o paso de vehículos.
+
+###### Nodos IoT (myDevices)
+
+Debido á limitada cantidade de sensores existentes nesta web e á imposibilidade de usar actuadores, integraronse 3 sensores: un sensor de distancia, un pulsador e un sensor de luminosidade. Os dous primeiros sensores utilízanse para detectar a presenza de vehículos ou peatóns respectivamente e o sensor de luminosidade utilízase para detectar a noite. Como se mencionou no apartado anterior, cada un destes datos utilízase para modificar o estado actual do semáforo.
+
+###### Integración (MQTT)
+
+A comunicación mediante o broker de MQTT realízase con dúas finalidades: comunicar os sensores coa lóxica presente en FlowFuse e enviar ordes ao semáforo. Aínda que estas últimas se volven a recibir dentro do FlowFuse, decidiuse realizar esta implementación porque nunha implementación real esta comunicación sí que se realizaría mediante MQTT, xa que o semáforo sería un dispositivo remoto e non se atoparía dentro de FlowFuse. 
+
+Utilizáronse 7 tópicos MQTT diferentes para reportar o estado de cada un dos sensores (3), modificar o estado de cada unha das luces do semáforo (2), indicar o nivel de luminosidade (1) e iniciar a conta atrás que indica o tempo restante que teñen os peatóns para cruzar (1). Sería tamén posible xuntar os últimos 4 tópicos nun indicando a acción a realizar dentro dun payload en formato JSON, no entanto, escolliuse a primeira opción para simplificar a estructura do fluxo.
+
+#### Dashboard
+
+#### Integración Open Weather
