@@ -1,6 +1,5 @@
 #### Deseño
 
-![image](/home/user/Descargas/arquitectura_napiot.jpg)
 
 #### Implementación
 
