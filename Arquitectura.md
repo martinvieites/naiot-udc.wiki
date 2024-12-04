@@ -86,7 +86,7 @@ A implementación en FlowFuse é a seguinte:
 
 ![imagen](https://github.com/user-attachments/assets/9c7e2ffd-60c7-47d3-8473-8273c58b3e01)
 
-Como se pode ver na captura, en primeiro lugar úsase un nodo openweathermap de tipo input conectado a un conmutador que compara o valor recibido cos valores indicados arriba. Se coincide cos valores Fog y Mist a variable global "instensidad" establecese cómo "alta", o "baja" en caso contrario. O seguinte nodo copia o valor da intensidade en el payload que se publica despois de 3 segundos no tema devices/es/udc/MUIoT-NAPIoT/SmartTrafficLight/intensity. A espera de 3 segundos realizase como sincronización, para que a mensaxe MQTT se envíe unha vez que xa está o valor no payload.
+Como se pode ver na captura, en primeiro lugar úsase un nodo openweathermap de tipo input conectado a un conmutador que compara o valor recibido cos valores indicados arriba. Se coincide cos valores "_Fog_" ou "_Mist_" a variable global "instensidad" establecese cómo "alta", e se establece como "baja" en caso contrario. O seguinte nodo copia o valor da intensidade en el payload que se publica despois de 3 segundos no tema devices/es/udc/MUIoT-NAPIoT/SmartTrafficLight/intensity. A espera de 3 segundos realizase como sincronización, para que a mensaxe MQTT se envíe unha vez que xa está o valor no payload.
  
 
 
