@@ -11,7 +11,7 @@ A conectividade Wi-Fi permite que toda a información de múltiples semáforos s
 
 Ademáis, esta nube envía e recibe información de APIs externos. Por exemplo, si o tempo é de 'neboa', o semáforo pode configurarse para que se ilumine de forma intermitente.
 
-![arquitectura_napiot](https://github.com/user-attachments/assets/29420e86-a075-49f3-9ba2-d02e15dc9291)
+![arquitectura_napiot drawio](https://github.com/user-attachments/assets/b003dec7-9d29-49de-ace8-50aebdaebc8a)
 
 #### Implementación
 
