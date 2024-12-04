@@ -1,5 +1,15 @@
 #### Deseño
 
+O sistema consta dunha serie de semáforos conectado á nube mediante Wi-Fi. Cada semáforo utiliza un ESP32 como cerebro que vai conectado aos sensores: sensor de iluminación, sensor de distancia mediante ultrasons e un butón; e actuadores como son o módulo RTC, o zumbador e os LED da matriz e do módulo de semáforo.
+
+Os usuarios da vía interatúan con este semáforo das seguintes formas:
+- O peatón pulsa o botón cando quere cruzar, para que este decida cando debe bloquear o paso para os vehículos e abrilo para os peatóns
+- O sensor de ultrasons permite que o semáforo traballe de forma máis intelixente e favoreza a fluidez do tráfico, cando un cruce na calzada fai uso de varios semáforos e unha das vías está máis concurrida que as demáis, o tempo que pasa en verde pode ser maior.
+- O semáforo emite ademáis señais sonoras cando se atopa en verde para os peatóns, facilitando o seu uso para usuarios con problemas visuais.
+
+A conectividade Wi-Fi permite que toda a información de múltiples semáforos sexa almacenada nunha nube donde os administradores teñen aceso centralizado e poden tomar medidas. Os administradores terían aceso á nube mediante un front end accesible de modo remoto
+
+Ademáis, esta nube envía e recibe información de APIs externos. Por exemplo, si o tempo é de 'neboa', o semáforo pode configurarse para que se ilumine de forma intermitente.
 ![arquitectura_napiot](https://github.com/user-attachments/assets/29420e86-a075-49f3-9ba2-d02e15dc9291)
 
 #### Implementación
