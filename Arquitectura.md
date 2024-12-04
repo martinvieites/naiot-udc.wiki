@@ -1,5 +1,6 @@
 #### Deseño
 
+![arquitectura_napiot](https://github.com/user-attachments/assets/29420e86-a075-49f3-9ba2-d02e15dc9291)
 
 #### Implementación
 
