@@ -29,7 +29,7 @@ Neste caso cando se recibe a actualización do valor deste sensor, compárase cu
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/befa6266-1fef-4f85-b4ec-2bee7f116e7f">
 
-Cando se recibe unha pulsación do botón comprobase que o semáforo dos vehículos se encontra en verde e iníciase a secuencia normal dun semáforo para pasar de verde a vermello. A diferencia dun semáforo real este non permitiría de novo o paso dos vehículos de xeito automático despois dun tempo, se non que dependeríamos do seguinte sensor para realizar esta acción.
+Cando se recibe unha pulsación do botón compróbase que o semáforo dos vehículos se encontra en verde e iníciase a secuencia normal dun semáforo para pasar de verde a vermello. A diferencia dun semáforo real este non permitiría de novo o paso dos vehículos de xeito automático despois dun tempo, se non que dependeríamos do seguinte sensor para realizar esta acción.
 
 - Sensor de distancia
 
