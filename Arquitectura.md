@@ -10,6 +10,7 @@ Os usuarios da vía interatúan con este semáforo das seguintes formas:
 A conectividade Wi-Fi permite que toda a información de múltiples semáforos sexa almacenada nunha nube donde os administradores teñen aceso centralizado e poden tomar medidas. Os administradores terían aceso á nube mediante un front end accesible de modo remoto
 
 Ademáis, esta nube envía e recibe información de APIs externos. Por exemplo, si o tempo é de 'neboa', o semáforo pode configurarse para que se ilumine de forma intermitente.
+
 ![arquitectura_napiot](https://github.com/user-attachments/assets/29420e86-a075-49f3-9ba2-d02e15dc9291)
 
 #### Implementación
