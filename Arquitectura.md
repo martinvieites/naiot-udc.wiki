@@ -50,3 +50,39 @@ Utilizáronse 7 tópicos MQTT diferentes para reportar o estado de cada un dos s
 #### Dashboard
 
 #### Integración Open Weather
+
+Este sistema está integrado ca api de Open Weather Map para acceder a datos meteorológicos en tempo real. Esta integración é sencilla xa que existe un nodo de OpenWeatherMap en Node-RED, sendo necesario acceder a https://home.openweathermap.org/ para obter a API key. Entre as opcións que se proporcionan están a de obter información do clima actual ou obter un pronóstico de 5 días para unha ubicación específica, proporcionando actualizacións de cambios meteorológicos cada 10 minutos.
+
+No caso do semáforo intelixente, interésanos obter a información sobre o clima actual da cidade de A Coruña, de forma que dependendo desta, se modifique a intensidade das luces do semáforo (baixa ou alta).
+
+O resultado detallado da resposta do clima actual é:
+
+> * weather: código corto do tempo actual 
+> * detail: descripción corta do tempo actual
+> * icon: código do icono do tempo para as condicións actuais.
+> * tempk: temperatura actual en Kelvin
+> * tempc: temperatura actual en Celsius
+> * temp_maxc: temperatura máxima en Celsius
+> * temp_minc: temperatura mínima en Celsius
+> * humidity: valor actual da humedade en %
+> * pressure: valor da presión en hPa
+> * maxtemp: temperatura máxima en Kelvin
+> * mintemp: temperatura mínima en Kelvin
+> * windspeed: velocidade do vento en metros por segundo
+> * winddirection: dirección do vento en grados meteorológicos
+> * location: nombre da localidade da que se obteñen os datos
+> * sunrise: timestamp de cando amanece
+> * sunset: timestamp da posta do sol
+> * clouds: nubosidade en %
+> * description: breve descripción de toda esta infromación
+
+Un ejemplo da información recibida é:
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/7e97f10f-664b-465e-9c1e-60f418427f41">
+
+En concreto, na nosa solución usaremos únicamente o valor recibido do campo "weather" dado que non hay ningún outro que nos proporcione máis información sobre a visibilidade. Este campo pode ter distintos valores como Drizzle, Thunderstorm, Fog, Rain, Snow, Clouds o Clear. De esta forma, se recibimos "Fog" o "Drizzle" a intensidade das luces pasará a ser "Alta" e si se recibe calquer outro valor, a intensidade manterase "Baixa".
+
+ 
+
+
+
