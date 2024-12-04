@@ -49,6 +49,35 @@ Utilizáronse 7 tópicos MQTT diferentes para reportar o estado de cada un dos s
 
 #### Dashboard
 
+Implementouse un dashboard con 4 nodos que mostran de forma interactiva os datos de maior interese:
+
+-  Un nodo tipo “gauge”, que mostra o estado actual do semáforo de peóns. Coincide co valor en tempo real deste semáforo, resultado da lóxica implementada dadas as variables medidas. Este nodo conta con 4 estados, aínda que o estado 1 non é necesario utilizalo neste caso. 
+
+| Código | Color |
+| ------ | ----- |
+| 0      | Verde |
+| 1      | Ámbar |
+| 2      | Vermello |
+| 3      | Apagado |
+
+![imagen](https://github.com/user-attachments/assets/4be54764-9a0a-42da-baac-2067b81cf75d)
+
+- Un nodo tipo “gauge”, que mostra o estado actual do semáforo de coches. Conta igualmente con 4 estados, que indican a acción para executar polos condutores.
+
+![imagen](https://github.com/user-attachments/assets/e8548c2c-3faa-405c-b707-ccaab256cf68)
+
+- Un nodo tipo “gauge” que mostra o tempo restante que ten o peón para cruzar mentres está a luz verde, o contador comeza en 10 (segundos) e vai decrecendo ata chegar a 0.
+
+![imagen](https://github.com/user-attachments/assets/93c8c062-ef97-4b26-890f-af90f749c4c1)
+
+- Un nodo tipo “text” que mostra en formato texto o nivel de intensidade da luz obtida da API de OpenWeathermap. Esta variable só terá valor de alta  ou baixa.
+
+![imagen](https://github.com/user-attachments/assets/76f3fa3b-f36d-43a5-9b5c-61e6163a2b7d)
+
+O dashboard resultante é o seguinte:
+
+![imagen](https://github.com/user-attachments/assets/43dde080-d49b-4fa7-b943-2382f6f725cb)
+
 #### Integración Open Weather
 
 Este sistema está integrado ca api de Open Weather Map para acceder a datos meteorológicos en tempo real. Esta integración é sencilla xa que existe un nodo de OpenWeatherMap en Node-RED, sendo necesario acceder a https://home.openweathermap.org/ para obter a API key. Entre as opcións que se proporcionan están a de obter información do clima actual ou obter un pronóstico de 5 días para unha ubicación específica, proporcionando actualizacións de cambios meteorológicos cada 10 minutos.
