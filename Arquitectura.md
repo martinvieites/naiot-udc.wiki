@@ -23,29 +23,29 @@ Cando calquera dos sensores presentes no semáforo sufre un cambio no seu estado
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/9ce90f76-9ef8-4e61-ac63-0a839b629f6b">
 
-Neste caso cando se recibe a actualización do valor deste sensor, compárase cun valor establecido que nos indicaría se é de noite ou de día. Posteriormente modifícanse as variables que almacenan o estado dos semáforos e envíanselle as actualizacións a este mediante MQTT. Finalmente o semáforo recibe as actualizacións dende o MQTT e actualiza o seu estado, funcionando de xeito convencional cando é de día e poñéndose en ámbar durante a noite. 
+Neste caso, cando se recibe a actualización do valor deste sensor, compárase cun valor establecido que nos indicaría se é de noite ou de día. Posteriormente, modifícanse as variables que almacenan o estado dos semáforos e envíanselle as actualizacións a este mediante MQTT. Finalmente, o semáforo recibe as actualizacións dende o MQTT e actualiza o seu estado, funcionando de xeito convencional cando é de día e poñéndose en ámbar durante a noite. 
 
 - Botón
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/befa6266-1fef-4f85-b4ec-2bee7f116e7f">
 
-Cando se recibe unha pulsación do botón compróbase que o semáforo dos vehículos se encontra en verde e iníciase a secuencia normal dun semáforo para pasar de verde a vermello. A diferencia dun semáforo real este non permitiría de novo o paso dos vehículos de xeito automático despois dun tempo, se non que dependeríamos do seguinte sensor para realizar esta acción.
+Cando se recibe unha pulsación do botón, compróbase que o semáforo dos vehículos se encontra en verde e iníciase a secuencia normal dun semáforo para pasar de verde a vermello. A diferencia dun semáforo real, este non permitiría de novo o paso dos vehículos de xeito automático despois dun tempo, senón que dependeríamos do seguinte sensor para realizar esta acción.
 
 - Sensor de distancia
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/f660e108-c904-413d-bfcf-9d48de8199d5">
 
-Cando o semáforo dos vehículos se atopa cerrado e se detecta a presenza dalgún vehículo esperando, indicaselle ao semáforo que debe iniciar a secuencia para permitir o paso destes. Primeiro envíase a orde de comenzar o temporizador que se mostrará aos peóns e posteriormente envíase a mensaxe que establece o semáforo para permitir o paso de vehículos.
+Cando o semáforo dos vehículos se atopa cerrado e se detecta a presenza dalgún vehículo esperando, indícaselle ao semáforo que debe iniciar a secuencia para permitir o paso destes. Primeiro envíase a orde de comenzar o temporizador que se mostrará aos peóns e, posteriormente, envíase a mensaxe que establece o semáforo para permitir o paso de vehículos.
 
 ###### Nodos IoT (myDevices)
 
-Debido á limitada cantidade de sensores existentes nesta web e á imposibilidade de usar actuadores, integraronse 3 sensores: un sensor de distancia, un pulsador e un sensor de luminosidade. Os dous primeiros sensores utilízanse para detectar a presenza de vehículos ou peóns respectivamente e o sensor de luminosidade utilízase para detectar a noite. Como se mencionou no apartado anterior, cada un destes datos utilízase para modificar o estado actual do semáforo.
+Debido á limitada cantidade de sensores existentes nesta web e á imposibilidade de usar actuadores, integráronse 3 sensores: un sensor de distancia, un pulsador e un sensor de luminosidade. Os dous primeiros sensores utilízanse para detectar a presenza de vehículos ou peóns respectivamente e o sensor de luminosidade utilízase para detectar a noite. Como se mencionou no apartado anterior, cada un destes datos utilízase para modificar o estado actual do semáforo.
 
 ###### Integración (MQTT)
 
 A comunicación mediante o broker de MQTT realízase con dúas finalidades: comunicar os sensores coa lóxica presente en FlowFuse e enviar ordes ao semáforo. Aínda que estas últimas se volven a recibir dentro do FlowFuse, decidiuse realizar esta implementación porque nunha implementación real esta comunicación sí que se realizaría mediante MQTT, xa que o semáforo sería un dispositivo remoto e non se atoparía dentro de FlowFuse. 
 
-Utilizáronse 7 tópicos MQTT diferentes para reportar o estado de cada un dos sensores (3), modificar o estado de cada unha das luces do semáforo (2), indicar o nivel de luminosidade (1) e iniciar a conta atrás que indica o tempo restante que teñen os peóns para cruzar (1). Sería tamén posible xuntar os últimos 4 tópicos nun indicando a acción a realizar dentro dun payload en formato JSON, no entanto, escolliuse a primeira opción para simplificar a estructura do fluxo.
+Utilizáronse 7 tópicos MQTT diferentes para reportar o estado de cada un dos sensores (3), modificar o estado de cada unha das luces do semáforo (2), indicar o nivel de luminosidade (1) e iniciar a conta atrás que indica o tempo restante que teñen os peóns para cruzar (1). Sería tamén posible xuntar os últimos 4 tópicos en solo un, indicando a acción a realizar dentro dun payload en formato JSON, no entanto, escolliuse a primeira opción para simplificar a estructura do fluxo.
 
 #### Dashboard
 
@@ -70,7 +70,7 @@ Implementouse un dashboard con 4 nodos que mostran de forma interactiva os datos
 
 ![imagen](https://github.com/user-attachments/assets/93c8c062-ef97-4b26-890f-af90f749c4c1)
 
-- Un nodo tipo “text” que mostra en formato texto o nivel de intensidade da luz obtida da API de OpenWeathermap. Esta variable só terá valor de alta  ou baixa.
+- Un nodo tipo “text” que mostra en formato texto o nivel de intensidade da luz obtida da API de OpenWeathermap. Esta variable só terá valor de alta ou baixa.
 
 ![imagen](https://github.com/user-attachments/assets/76f3fa3b-f36d-43a5-9b5c-61e6163a2b7d)
 
@@ -80,30 +80,30 @@ O dashboard resultante é o seguinte:
 
 #### Integración Open Weather
 
-Este sistema está integrado ca api de Open Weather Map para acceder a datos meteorológicos en tempo real. Esta integración é sencilla xa que existe un nodo de OpenWeatherMap en Node-RED, sendo necesario acceder a https://home.openweathermap.org/ para obter a API key. Entre as opcións que se proporcionan están a de obter información do clima actual ou obter un pronóstico de 5 días para unha ubicación específica, proporcionando actualizacións de cambios meteorológicos cada 10 minutos.
+Este sistema está integrado ca api de Open Weather Map para acceder a datos meteorolóxicos en tempo real. Esta integración é sinxela, xa que existe un nodo de OpenWeatherMap en Node-RED, sendo necesario aceder a https://home.openweathermap.org/ para obter a API key. Entre as opcións que se proporcionan están a de obter información do clima actual ou obter un pronóstico de 5 días para unha ubicación específica, proporcionando actualizacións de cambios meteorolóxicos cada 10 minutos.
 
 No caso do semáforo intelixente, interésanos obter a información sobre o clima actual da cidade de A Coruña, de forma que dependendo desta, se modifique a intensidade das luces do semáforo (baixa ou alta).
 
 O resultado detallado da resposta do clima actual é:
 
 > * weather: código corto do tempo actual 
-> * detail: descripción corta do tempo actual
+> * detail: descrición corta do tempo actual
 > * icon: código do icono do tempo para as condicións actuais.
 > * tempk: temperatura actual en Kelvin
 > * tempc: temperatura actual en Celsius
 > * temp_maxc: temperatura máxima en Celsius
 > * temp_minc: temperatura mínima en Celsius
-> * humidity: valor actual da humedade en %
+> * humidity: valor actual da humidade en %
 > * pressure: valor da presión en hPa
 > * maxtemp: temperatura máxima en Kelvin
 > * mintemp: temperatura mínima en Kelvin
 > * windspeed: velocidade do vento en metros por segundo
-> * winddirection: dirección do vento en grados meteorológicos
-> * location: nombre da localidade da que se obteñen os datos
+> * winddirection: dirección do vento en grados meteorolóxicos
+> * location: nome da localidade da que se obteñen os datos
 > * sunrise: timestamp de cando amanece
 > * sunset: timestamp da posta do sol
 > * clouds: nubosidade en %
-> * description: breve descripción de toda esta infromación
+> * description: breve descrición de toda esta información 
 
 Un exemplo da información recibida é:
 
@@ -115,7 +115,7 @@ A implementación en FlowFuse é a seguinte:
 
 ![imagen](https://github.com/user-attachments/assets/9c7e2ffd-60c7-47d3-8473-8273c58b3e01)
 
-Como se pode ver na captura, en primeiro lugar úsase un nodo openweathermap de tipo input conectado a un conmutador que compara o valor recibido cos valores indicados arriba. Se coincide cos valores "_Fog_" ou "_Mist_" a variable global "instensidad" establecese cómo "alta", e se establece como "baja" en caso contrario. O seguinte nodo copia o valor da intensidade en el payload que se publica despois de 3 segundos no tema devices/es/udc/MUIoT-NAPIoT/SmartTrafficLight/intensity. A espera de 3 segundos realizase como sincronización, para que a mensaxe MQTT se envíe unha vez que xa está o valor no payload.
+Como se pode ver na captura, en primeiro lugar úsase un nodo openweathermap de tipo input conectado a un conmutador que compara o valor recibido cos valores indicados arriba. Se coincide cos valores "_Fog_" ou "_Mist_", a variable global "instensidad" establecese cómo "alta", e se establece como "baja" en caso contrario. O seguinte nodo copia o valor da intensidade no payload que se publica despois de 3 segundos no tema devices/es/udc/MUIoT-NAPIoT/SmartTrafficLight/intensity. A espera de 3 segundos realízase a modo de sincronización, para asegurar que o resultado da petición ao API xa está disponible no momento que se publica no topic MQTT
  
 
 
