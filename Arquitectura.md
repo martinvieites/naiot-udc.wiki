@@ -76,7 +76,7 @@ O resultado detallado da resposta do clima actual é:
 > * clouds: nubosidade en %
 > * description: breve descripción de toda esta infromación
 
-Un ejemplo da información recibida é:
+Un exemplo da información recibida é:
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/7e97f10f-664b-465e-9c1e-60f418427f41">
 
