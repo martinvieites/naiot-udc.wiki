@@ -82,6 +82,7 @@ Un exemplo da información recibida é:
 
 En concreto, na nosa solución usaremos únicamente o valor recibido do campo "weather" dado que non hay ningún outro que nos proporcione máis información sobre a visibilidade. Este campo pode ter distintos valores como Drizzle, Thunderstorm, Fog, Rain, Snow, Clouds o Clear. De esta forma, se recibimos "Fog" o "Drizzle" a intensidade das luces pasará a ser "Alta" e si se recibe calquer outro valor, a intensidade manterase "Baixa".
 
+A implementación en FlowFuse é a seguinte:
  
 
 
