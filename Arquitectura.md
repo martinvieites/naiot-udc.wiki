@@ -80,9 +80,13 @@ Un exemplo da información recibida é:
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/7e97f10f-664b-465e-9c1e-60f418427f41">
 
-En concreto, na nosa solución usaremos únicamente o valor recibido do campo "weather" dado que non hay ningún outro que nos proporcione máis información sobre a visibilidade. Este campo pode ter distintos valores como Drizzle, Thunderstorm, Fog, Rain, Snow, Clouds o Clear. De esta forma, se recibimos "Fog" o "Drizzle" a intensidade das luces pasará a ser "Alta" e si se recibe calquer outro valor, a intensidade manterase "Baixa".
+En concreto, na nosa solución usaremos únicamente o valor recibido do campo "weather" dado que non hay ningún outro que nos proporcione máis información sobre a visibilidade. Este campo pode ter distintos valores como Drizzle, Thunderstorm, Fog, Rain, Snow, Clouds o Clear. De esta forma, se recibimos "Fog" o "Mist" a intensidade das luces pasará a ser "Alta" e si se recibe calquer outro valor, a intensidade manterase "Baixa".
 
 A implementación en FlowFuse é a seguinte:
+
+![imagen](https://github.com/user-attachments/assets/9c7e2ffd-60c7-47d3-8473-8273c58b3e01)
+
+Como se pode ver na captura, en primeiro lugar úsase un nodo openweathermap de tipo input conectado a un conmutador que compara o valor recibido cos valores indicados arriba. Se coincide cos valores Fog y Mist a variable global "instensidad" establecese cómo "alta", o "baja" en caso contrario. O seguinte nodo copia o valor da intensidade en el payload que se publica despois de 3 segundos no tema devices/es/udc/MUIoT-NAPIoT/SmartTrafficLight/intensity.
  
 
 
