@@ -1,4 +1,17 @@
 #### Ana
+Nodo Semáforo Peatón:
+- Deseño da placa de probas
+<img src="https://github.com/user-attachments/assets/78ce6849-4232-4ed8-b189-e74153e2b210" width="400">
+
+- Esquemático
+<img src="https://github.com/user-attachments/assets/a6eb253c-c572-410f-9588-9b17723a26e9" width="400">
+
+- PCB
+<img src="https://github.com/user-attachments/assets/434a42d5-60c9-43ff-b5c4-839e14bdd9c1" width="400">
+
+- Hardware
+<img src="https://github.com/user-attachments/assets/09d751c3-57e4-45cf-ac81-200142ef0a8b" width="400">
+
 
 #### Clara
 Neste apartado recóllese o deseño en Fritzing  para o nodo composto polo **sensor de distancia** e o **buzzer**.
