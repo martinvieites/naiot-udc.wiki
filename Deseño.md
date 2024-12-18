@@ -1,6 +1,21 @@
 #### Ana
 
 #### Clara
+Neste apartado recóllese o deseño en Fritzing  para o nodo composto por **sensor de ultrasonidos** e **buzzer**.
+
+- Deseño da placa de probas
+<img src="https://github.com/user-attachments/assets/0f43bdc5-dd07-47a8-bf1f-893508e67863" width="400">
+
+- Esquemático
+<img src="https://github.com/user-attachments/assets/68cfce52-faed-44e8-b352-040f122c661d" width="400">
+
+- PCB
+<img src="https://github.com/user-attachments/assets/705ca83c-d30a-4bec-b597-0340d16662a5" width="400">
+
+- Hardware
+<img src="https://github.com/user-attachments/assets/94e4a128-18bc-407e-b2c0-55999dff308e" width="400">
+
+
 
 #### Martín
 
