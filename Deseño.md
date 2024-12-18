@@ -1,7 +1,7 @@
 #### Ana
 
 #### Clara
-Neste apartado recóllese o deseño en Fritzing  para o nodo composto por **sensor de ultrasonidos** e **buzzer**.
+Neste apartado recóllese o deseño en Fritzing  para o nodo composto polo **sensor de ultrasonidos** e **buzzer**.
 
 - Deseño da placa de probas
 <img src="https://github.com/user-attachments/assets/0f43bdc5-dd07-47a8-bf1f-893508e67863" width="400">
