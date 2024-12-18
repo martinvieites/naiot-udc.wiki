@@ -16,4 +16,8 @@
 
 <img src="https://github.com/user-attachments/assets/4fd4a863-028d-492a-b8f7-337f55ed6a9f" width="400">
 
+- Hardware
+
+<img src="https://github.com/user-attachments/assets/5947be9e-8bc7-4ce3-981b-d183f55e0b8d" width="400">
+
 #### Pablo
