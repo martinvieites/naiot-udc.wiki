@@ -66,7 +66,8 @@ Nesta secci√≥n se detalla o funcionamiento do RTC hardware xunto cos LED do sem√
 <img src="https://github.com/user-attachments/assets/46e7556a-5323-419e-9963-6a50e9b5fcef" width="400">
 
 
+
 - Hardware
 
-<img src="https://github.com/user-attachments/assets/ad6b8dfd-7b40-479c-9d43-58a4a9b66122" width="400">
+<img src="https://github.com/user-attachments/assets/c70c404a-44fb-4a47-ad00-3a6cc4b124fe" width="400">
 
