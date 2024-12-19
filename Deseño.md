@@ -53,16 +53,23 @@ Nesta sección se detalla o funcionamiento do RTC hardware xunto cos LED do sem�
 
 - Deseño da placa de probas:
 
-![circuito_ejemplo_bb](https://github.com/user-attachments/assets/03854361-bb9d-4016-b6c7-65b7994e531e)
+<img src="https://github.com/user-attachments/assets/03854361-bb9d-4016-b6c7-65b7994e531e" width="400">
+
 
 - Esquemático
 
 ![circuito_ejemplo_esquemático](https://github.com/user-attachments/assets/ee50b747-56bb-4d4f-ba29-fc4a8aabdf6a)
+<img src="https://github.com/user-attachments/assets/ee50b747-56bb-4d4f-ba29-fc4a8aabdf6a" width="400">
+
 
 - PCB
 
 ![circuito_ejemplo_pcb](https://github.com/user-attachments/assets/46e7556a-5323-419e-9963-6a50e9b5fcef)
+<img src="https://github.com/user-attachments/assets/46e7556a-5323-419e-9963-6a50e9b5fcef" width="400">
+
 
 - Hardware
 
 ![hardware_prototipo_napiot](https://github.com/user-attachments/assets/ad6b8dfd-7b40-479c-9d43-58a4a9b66122)
+<img src="https://github.com/user-attachments/assets/ad6b8dfd-7b40-479c-9d43-58a4a9b66122" width="400">
+
