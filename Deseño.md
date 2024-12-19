@@ -49,3 +49,21 @@ Neste apartado recóllese o deseño en Fritzing  para o nodo composto polo **sen
 <img src="https://github.com/user-attachments/assets/5947be9e-8bc7-4ce3-981b-d183f55e0b8d" width="400">
 
 #### Pablo
+Nesta sección se detalla o funcionamiento do RTC hardware xunto cos LED do semáforo para os vehículos da calzada.
+
+- Deseño da placa de probas:
+
+![circuito_ejemplo_bb](https://github.com/user-attachments/assets/1c1e07b4-70d5-4b18-a796-2a0d7280932e)
+
+- Esquemático
+
+![circuito_ejemplo_esquemático](https://github.com/user-attachments/assets/ee50b747-56bb-4d4f-ba29-fc4a8aabdf6a)
+
+- PCB
+
+![circuito_ejemplo_pcb](https://github.com/user-attachments/assets/46e7556a-5323-419e-9963-6a50e9b5fcef)
+
+- Hardware
+
+![hardware_prototipo_napiot](https://github.com/user-attachments/assets/ad6b8dfd-7b40-479c-9d43-58a4a9b66122)
+
