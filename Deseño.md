@@ -65,4 +65,4 @@ Nesta secci√≥n se detalla o funcionamiento do RTC hardware xunto cos LED do sem√
 
 - Hardware
 
-![hardware_prototipo_napiot](https://github.com/user-attachments/assets/ad6b8dfd-7b40-479c-9d43-58a4a9b66122)  width="400"
+![hardware_prototipo_napiot](https://github.com/user-attachments/assets/ad6b8dfd-7b40-479c-9d43-58a4a9b66122)
