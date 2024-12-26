@@ -31,7 +31,7 @@ Neste apartado recóllese o deseño en Fritzing  para o nodo composto polo **sen
 
 
 #### Martín
-
+Neste apartado recóllese o deseño en Fritzing para o nodo composto polo **pulsador** e a **matriz led**.
 - Deseño de Fritzing
 
 <img src="https://github.com/user-attachments/assets/a88e75dc-7d87-4ba2-9439-ee678f5b78c9" width="400">
