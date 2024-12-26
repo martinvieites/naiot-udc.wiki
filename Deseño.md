@@ -1,5 +1,5 @@
 #### Ana
-Nodo Semáforo Peatón:
+Nodo Semáforo Peatón: Este nodo conta cun led RGB que funciona como semáforo de peóns e un sensor de luminosidade que permite detectar se é de día ou de noite.
 - Deseño da placa de probas
 <img src="https://github.com/user-attachments/assets/78ce6849-4232-4ed8-b189-e74153e2b210" width="400">
 
