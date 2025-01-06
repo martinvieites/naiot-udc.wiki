@@ -55,4 +55,4 @@ Finalmente para o caso da conta atrás, tan só é necesario publicar no seu tó
 
 #### Código fonte
 
-As modificacións necesarias no código para esta práctica son mínimas. Tan só sería necesario modificar as constantes "ssid" e "password" para que todos os nodos se atopen dentro da misma rede e modificiar a dirección do servidor MQTT para que esta se corresponda coa dirección do cloudlet.
+As modificacións necesarias no código para esta práctica son mínimas. Tan só sería necesario modificar as constantes "ssid" e "password" para que todos os nodos se atopen dentro da misma rede e cambiar a dirección do servidor MQTT para que esta se corresponda coa dirección do cloudlet.
