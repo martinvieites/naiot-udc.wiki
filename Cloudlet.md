@@ -45,9 +45,9 @@ A lóxica presente para os dous semáforos é identica, configurase o selector p
 
 <img width="712" alt="imagen" src="https://github.com/user-attachments/assets/76c2ba74-5d78-4c0e-b1cc-9bcdf39ff3c5" />
 
-No caso do zumbador, este actívase cando se detecta que o semáforo dos peóns cambiou a verde, polo que necesitamos publicar un 0 (verde) para que este emita son e calquer outra cor para que deixe de soar. Esto conseguese completando os campos "On payload" e "Off payload".
+No caso do zumbador, este actívase cando se publica un 1, para activar o son, ou un 0, para desactivalo, no seu tópico correspondente. Para esto emprégase un interruptor que publica o mensaxe correspondente ao activarse ou desactivarse.
 
-<img width="708" alt="imagen" src="https://github.com/user-attachments/assets/6b6667ad-f7d9-40dd-9717-abcce7738c1e" />
+<img width="792" alt="imagen" src="https://github.com/user-attachments/assets/4dbeb97a-e2a1-47c1-af69-24c35402eccd" />
 
 Finalmente para o caso da conta atrás, tan só é necesario publicar no seu tópico correspondente o payload "start" no seu tópico correspondente. Esto pódese realizar mediante un simple botón.
 
