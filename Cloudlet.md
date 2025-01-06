@@ -49,7 +49,7 @@ No caso do zumbador, este actívase cando se publica un 1, para activar o son, o
 
 <img width="792" alt="imagen" src="https://github.com/user-attachments/assets/4dbeb97a-e2a1-47c1-af69-24c35402eccd" />
 
-Finalmente para o caso da conta atrás, tan só é necesario publicar no seu tópico correspondente o payload "start" no seu tópico correspondente. Esto pódese realizar mediante un simple botón.
+Finalmente para o caso da conta atrás, tan só é necesario publicar o payload "start" no seu tópico correspondente. Esto pódese realizar mediante un simple botón.
 
 <img width="709" alt="imagen" src="https://github.com/user-attachments/assets/cfe0d6d4-aae2-42fe-9c8d-cafc39e5fcef" />
 
