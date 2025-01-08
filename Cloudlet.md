@@ -41,11 +41,11 @@ Para a creación do dashboard empregáronse 2 selectores para indicar a cor de c
 
 <img width="632" alt="imagen" src="https://github.com/user-attachments/assets/50029d74-d3ea-466c-94a9-b0ec67457350" />
 
-A lóxica presente para os dous semáforos é identica, configurase o selector para que publice no msg.payload o valor correspondente a cada cor do semáforo e este publícase no tópico adecuado para cada un.
+A lóxica presente para os dous semáforos é idéntica, configúrase o selector para que indique no msg.payload o valor correspondente a cada cor do semáforo e este publícase no tópico adecuado para cada un.
 
 <img width="712" alt="imagen" src="https://github.com/user-attachments/assets/76c2ba74-5d78-4c0e-b1cc-9bcdf39ff3c5" />
 
-No caso do zumbador, este actívase cando se publica un 1, para activar o son, ou un 0, para desactivalo, no seu tópico correspondente. Para esto emprégase un interruptor que publica o mensaxe correspondente ao activarse ou desactivarse.
+No caso do zumbador, este actívase cando se publica un 1 no seu tópico correspondente e desactívase cando se publica un 0. Para esto emprégase un interruptor que publica o mensaxe correspondente ao activarse ou desactivarse.
 
 <img width="792" alt="imagen" src="https://github.com/user-attachments/assets/4dbeb97a-e2a1-47c1-af69-24c35402eccd" />
 
