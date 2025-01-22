@@ -7,6 +7,6 @@ Para este primeiro caso de uso o que se fai é comprobar o valor do sensor de di
 ### Almacenar datos de visibilidade
 
 
-Cando de registran os datos no fichero "registro.txt", se reestablecen os valores. E siguensen rexistrando os datos para o próximo ficheiro.
+Os datos cargánse no ficheiro "registro.txt" unha vez ó día. Unha vez feito, reestablecense os valores, e siguensen rexistrando os datos do seguinte día.
 
 
