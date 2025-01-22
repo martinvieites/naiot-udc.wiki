@@ -10,7 +10,7 @@ No primeiro caso de uso, compárase a distancia dun coche nun instante coa dista
 ### Almacenar datos de visibilidade
 
 
-Os datos cargánse no ficheiro "registro.txt" unha vez ao día. Unha vez feito, reestablécense os valores, e seguen a rexistrarse os datos do seguinte día.
+Outro caso de uso consiste en recoñecer os momentos de baixa visibilidade. Para esto, cada vez que se reciba un valor de luminosidade, se comproba se este é maior ou menor de un umbral, se o valor é menor, considérase que hai mala visibilidade, e se é maior, a visibilidade é boa. Os datos almacenados son o instante no que a visibilidade comezou a ser mala e o instante no que mellorou, polo que si se reciben varios datos seguidos menores do umbral, sólo se gardará o primeiro. O resultado é que temos un conxunto de instantes nos que a visibilidade pasou de boa  a mala e viceversa
 
 <img width="1030" alt="imagen" src="https://github.com/user-attachments/assets/45a7a7f7-cbd7-4283-8301-b243d08ffb22" />
 
