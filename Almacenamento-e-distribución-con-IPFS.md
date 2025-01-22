@@ -2,7 +2,7 @@ Neste apartado recollense os cambios realizados para introducir uns casos de uso
 
 
 ### Contabilizar vehículos
-Para este primeiro caso de uso o que se fai é comprobar o valor do sensor de distancia respecto o valor límite, e se este valor é menor, contabilizase un coche para a hora na que sucede. De esta forma obstense o número de vehículos que circularon polo semáforo en cada hora.
+No primeiro caso de uso, se compara a distancia dun coche nun instante coa distancia no instante anterior, no caso de que o dato máis recente teña un valor maior que o anterior, se contabilizará que pasou un vehículo. O obxectivo é saber con esto cantos vehículos pasaron polo semáforo a cada hora do día
 
 ### Almacenar datos de visibilidade
 
