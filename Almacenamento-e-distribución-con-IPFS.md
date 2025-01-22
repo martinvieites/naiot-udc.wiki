@@ -1,4 +1,4 @@
-Neste apartado recollense os cambios realizados para introducir uns casos de uso que utilicen IPFS e Smart Contracts para o almacenamento de datos en blockchain no noso proyecto do Semáforo Intelixente. En total, vanse a almacenar os datos recollidos de sensores: os valores de visibilidade e o seu instante, e datos sobre o número de vehículos que pasan polo semáforo cada hora. Estos datos gardanse nun fichero que chamado "registro.txt".
+Neste apartado recollense os cambios realizados para introducir uns casos de uso que utilicen IPFS e Smart Contracts para o almacenamento de datos en blockchain no noso proyecto do Semáforo Intelixente. En total, vanse a almacenar os datos recollidos de sensores: os valores de visibilidade e o seu instante, e datos sobre o número de vehículos que pasan polo semáforo cada hora. Estos datos gárdanse nun ficheiro que chamado "registro.txt".
 
 
 ### Contabilizar vehículos
